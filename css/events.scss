@@ -1,0 +1,206 @@
+// Local
+@import './stylesheet.css';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li, ul, span{
+    font-family: Montserrat;
+    font-style: normal;
+}
+
+.container{
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -16px;
+    margin-right: -16px;
+}
+
+$color1: #0B090A;
+$color2: #FFF;
+$color3: #CE9E4A;
+$color4:  #131313;
+$color5: rgba(255, 255, 255, 0.70);
+
+// Classes
+.col-auto{
+    width: auto;
+}
+
+.d-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@for $col from 1 through 12 {
+    .col-#{$col} {
+        width: calc(100% / 12 * $col);
+    }
+}
+
+$medias:(
+    xl:1200px,
+    lg:980px,
+    md:840px,
+    sm:826px,
+);
+
+@each $screen, $width in $medias {
+  @media screen and (max-width: $width){
+    @for $col from 1 through 12 {
+        .col-#{$screen}-#{$col} {
+            width: calc(100% / 12 * $col);
+        }
+    }
+  }
+}
+
+@mixin fonts-value($color, $font-size, $font-weight){
+    color: $color;
+    font-size: $font-size;
+    font-weight: $font-weight;
+}
+
+// -------------------------- Header ---------------------- //
+.header{
+    height: 70px;
+    padding-bottom: 38px;
+    background: $color1;
+
+    .ul{
+        gap: 20px;
+        li{ 
+            a{
+                @include fonts-value($color5, 18px, 400);
+                text-decoration: none;
+            }
+            .active{
+                color:$color2;
+            }
+        }
+    }
+
+    .header-links{
+        justify-content: center;
+        gap: 12px;
+    }
+}
+// -------------------------- Hero Section ---------------------- //
+.hero{
+    background-image: url(../imgs/Container33.png);
+    height: 310px;
+    padding-bottom: 64px;
+    padding-top: 64px;
+    position: relative;
+    .overlay{
+        background-color: rgba(0, 0, 0, 0.70);
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 310px;
+        .container{
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 11px;
+            z-index: 2;
+            h1{
+                @include fonts-value($color2, 48px, 700);
+                line-height: 84px;
+                margin-top: 5%
+            }
+
+            p{
+                @include fonts-value($color2, 18px, 400);
+                line-height: 28.8px;
+            }
+        }
+    }
+}
+
+// -------------------------- sec2 ---------------------- //
+.sec2{
+    background: $color4;
+    padding-bottom: 150px;
+    padding-top: 150px;
+    .container{
+        text-align: center;
+        h2{
+           @include fonts-value($color2, 48px, 700); 
+           line-height: 84px;
+           margin-bottom: 27px;
+        }
+
+        p{
+            @include fonts-value($color2, 16px, 400); 
+        }
+
+        span{
+            @include fonts-value($color3, 16px, 400);
+            text-decoration: underline;
+        }
+    }
+}
+
+// -------------------------- Footer ---------------------- //
+.footer{
+    background: #000;
+    padding-top: 64px;
+    padding-bottom: 20px;
+
+    .row{
+        justify-content: space-between;
+        margin-bottom: 24px;
+
+        .footer-logo{
+            p{
+               @include fonts-value($color2, 18px, 400); 
+               margin-top: 31.3px;
+            }
+        }
+
+        .footer-row{
+            gap: 40px;
+            
+            h3{
+                @include fonts-value($color2, 16px, 600); 
+                margin-bottom: 27.3px
+            }
+
+            .ul{
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+                @include fonts-value($color5, 16px, 400); 
+            }
+        }
+    }
+
+    .bottom-footer{
+        flex-wrap: wrap;
+        p{
+            @include fonts-value($color5, 12px, 400); 
+        }
+
+        .ul{
+            gap: 12px;
+        }
+    }
+    
+}

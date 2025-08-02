@@ -1,0 +1,489 @@
+// Local
+@import './stylesheet.css';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li, ul, span{
+    font-family: Montserrat;
+    font-style: normal;
+}
+
+.container{
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -16px;
+    margin-right: -16px;
+}
+
+$color1: #0B090A;
+$color2: #FFF;
+$color3: #CE9E4A;
+$color4:  #131313;
+$color5: rgba(255, 255, 255, 0.70);
+
+// Classes
+.col-auto{
+    width: auto;
+}
+
+.d-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@for $col from 1 through 12 {
+    .col-#{$col} {
+        width: calc(100% / 12 * $col);
+    }
+}
+
+$medias:(
+    xl:1300px,
+    lg:980px,
+    md:840px,
+    sm:826px,
+);
+
+@each $screen, $width in $medias {
+  @media screen and (max-width: $width){
+    @for $col from 1 through 12 {
+        .col-#{$screen}-#{$col} {
+            width: calc(100% / 12 * $col);
+        }
+    }
+  }
+}
+
+@mixin fonts-value($color, $font-size, $font-weight){
+    color: $color;
+    font-size: $font-size;
+    font-weight: $font-weight;
+}
+
+// -------------------------- Header ---------------------- //
+
+.header{
+    height: 70px;
+    padding-bottom: 38px;
+    background-color: transparent;
+    position: absolute;
+    width: 100%;
+
+    .ul{
+        gap: 20px;
+        li{ 
+            a{
+                @include fonts-value($color5, 18px, 400);
+                text-decoration: none;
+            }
+            .active{
+                color:$color2;
+            }
+        }
+    }
+
+    .header-links{
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+// -------------------------- Hero Section ---------------------- //
+.hero{
+    min-height: 100vh;
+    text-align: center;
+    background: var(--color-black-70, rgba(0, 0, 0, 0.70));
+    background-image: url(../imgs/H&H-background.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .container{
+        padding-top: 20%;
+        padding-bottom: 20%;
+
+        span{
+        @include fonts-value($color3, 18px, 600);
+        }
+
+        h1{
+            @include fonts-value($color2, 72px, 700);
+            margin-bottom: 40px;
+            margin-top: 32px;
+        }
+
+        p{
+            @include fonts-value(#E3E3E3, 20px, 400);
+            margin-bottom: 48px;
+        }
+
+        .hero-btns{
+            justify-content: center;
+            gap: 24px;
+
+            .hero-a1{
+                @include fonts-value($color2, 16px, 400);
+                padding: 16px 24px;
+                min-height: 58px;
+                max-width: 221px;
+                border-radius: 4px;
+                box-shadow: 0 0 0 1px $color2 inset;
+                gap: 5px;
+            }
+
+            .hero-a2{
+                @include fonts-value($color4, 16px, 500);
+                padding: 16px 24px;
+                border-radius: 4px;
+                background: $color2;
+                box-shadow: 0 0 0 0 $color4 inset;
+                gap: 5px; 
+            }
+        }
+    }
+
+}
+
+// -------------------------- sec2-Explore---------------------- //
+.sec2-Explore{
+    background: #000;
+    background-image: url("../imgs/christopher-gower-m_HRfLhgABo-unsplash.jpg.png");
+    background-repeat: no-repeat;
+    background-size: 40% 100%;
+    background-position: center left;
+
+    .container{
+        flex-direction: column;
+        align-items: flex-end;
+        .sec2-text{
+            padding-bottom: 40px;
+            padding-top: 40px;
+            span{
+                @include fonts-value($color3, 16px, 400);
+                margin-top: 47px;
+            }
+
+            h2{
+                @include fonts-value($color2, 48px, 700);
+            }
+
+            p{
+                @include fonts-value($color2, 18px, 400);
+                margin-bottom: 44.29px;
+            }
+
+            .ul{
+                li{
+                    gap: 18px;
+                    justify-content: flex-start;
+                    align-items: flex-start;
+
+                    svg{
+                        border-radius: 8px;
+                        background: $color4;
+                    }
+
+                    h3{
+                        @include fonts-value($color2, 24px, 600);
+                        margin-bottom: 8px;
+                    }
+
+                    p{
+                        @include fonts-value($color5, 18px, 400);
+                    }
+                }
+            }
+
+            .sec2-link{
+                margin-bottom: 47px;
+            }
+            .sec2-a{
+                border-radius: 4px;
+                background: $color2;
+                box-shadow: 0 0 0 0 $color2 inset;
+                padding: 16px 24px;
+                @include fonts-value($color1, 16px, 500);
+            }
+        }
+    }
+}
+
+// -------------------------- sec3-Technology-Partners ---------------------- //
+.sec3-Technology-Partners{
+   .container{
+        margin-top: 48px;
+        margin-bottom: 48px;
+        text-align: center;
+        h3{
+            @include fonts-value($color1, 32px, 600);
+            margin-bottom: 32px;
+        }
+
+        .ul{
+            gap: 50px;
+            justify-content: center;
+        }
+    }
+}
+
+// -------------------------- sec4-Trusted-By ---------------------- //
+.sec4-Trusted-By{
+    background: #000;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+    h2{
+        @include fonts-value($color3, 48px, 700);
+        margin-bottom: 15.5px;
+    }
+    p{
+        @include fonts-value($color2, 16px, 400);
+        margin-bottom: 24px;
+    }
+    .ul{
+        gap: 48px;
+        margin-bottom: 24px;
+        justify-content: center;
+    }
+}
+
+// -------------------------- sec5-Targets ---------------------- //
+.sec5-Targets{
+    background: #000;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+    .ul{
+        gap: 32px;
+        li{
+            svg{
+                margin-bottom: 24px;
+            }
+            h3{
+                @include fonts-value($color2, 24px, 600);
+                margin-bottom: 11px;
+            }
+            p{
+                @include fonts-value($color2, 18px, 400);
+            }
+        }
+    }
+}
+
+// -------------------------- sec6-learning-community ---------------------- //
+.sec6-learning-community{
+    background: #131313;
+    padding-top: 100px;
+    padding-bottom: 108px;
+    text-align: left;
+
+    span{
+        @include fonts-value($color3, 16px, 400);
+    }
+
+    h2{
+        @include fonts-value($color2, 48px, 700);
+    }
+
+    p{
+        @include fonts-value($color2, 18px, 400);
+        margin-bottom: 38.19px;
+    }
+
+    .row{
+        flex-wrap: nowrap;
+        justify-content: center;
+        .sec6-content{
+            padding-left: 12px;
+            padding-right: 12px;
+
+            .sec6-img{
+                border-radius: 4px;
+                height: 280px;
+                overflow: hidden;
+                margin-bottom: 12px;
+
+                img{
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+
+            h3{
+                @include fonts-value($color5, 20px, 600);
+                border-radius: 1px;
+                background: rgba(246, 237, 221, 0.10);
+                padding: 6px 16px;
+                margin-bottom: 17.4px;
+            }
+
+            p{
+                @include fonts-value($color5, 16px, 400);
+                margin-bottom: 16px;
+            }
+
+            .sec6-link{
+                @include fonts-value($color3, 16px, 400);
+                justify-content: flex-start;
+                gap: 5px;
+            }
+        }
+    }
+}
+
+// -------------------------- sec7-Top-reads ---------------------- //
+.sec7-Top-reads{
+    background: #000;
+    padding-top: 100px;
+    padding-bottom: 108px;
+    text-align: left;
+
+    h2{
+        @include fonts-value($color2, 48px, 700);
+        line-height: 84px; /* 175% */
+    }
+
+    p{
+        @include fonts-value($color2, 18px, 400);
+        margin-bottom: 32px;
+    }
+
+    .row{
+        article{
+            padding-left: 12px;
+            padding-right: 12px;
+
+            .sec7-img{
+                border-radius: 4px;
+                height: 250px;
+                overflow: hidden;
+                margin-bottom: 16px;
+
+                img{
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+
+            h3{
+                @include fonts-value($color2, 24px, 600);
+                margin-bottom: 16px;
+            }
+
+            p{
+                @include fonts-value($color2, 16px, 400);
+                margin-bottom: 16px;
+            }
+
+            .sec7-link{
+                @include fonts-value($color3, 16px, 400);
+                justify-content: flex-start;
+                gap: 5px;
+            }
+        }
+    }
+}
+
+// -------------------------- sec8-Questions ---------------------- //
+.sec8-Questions{
+    background: #131313;
+    padding-top: 100px;
+    padding-bottom: 108px;
+    text-align: center;
+
+    h2{
+        @include fonts-value($color2, 48px, 700);
+        margin-bottom: 15.4px;
+    }
+
+    p{
+        @include fonts-value($color2, 18px, 400);
+        margin-bottom: 48px;
+    }
+
+    .ul{
+        flex-direction: column;
+        margin-bottom: 48px;
+        p{
+            @include fonts-value($color2, 20px, 600);
+        }
+    }
+
+    .sec8-link{
+        display: inline-block;
+        
+        .sec8-link-a{
+            border-radius: 4px;
+            background: $color4;
+            box-shadow: 0 0 0 1px $color2 inset;
+            @include fonts-value($color2, 16px, 400);
+            padding: 16px 24px;
+            max-width: 232px;
+            max-height: 58px;
+            gap: 6px;
+        }
+    }   
+}
+
+// -------------------------- Footer ---------------------- //
+.footer{
+    background: #000;
+    padding-top: 64px;
+    padding-bottom: 20px;
+
+    .row{
+        justify-content: space-between;
+        margin-bottom: 24px;
+
+        .footer-logo{
+            p{
+               @include fonts-value($color2, 18px, 400); 
+               margin-top: 31.3px;
+            }
+        }
+
+        .footer-row{
+            gap: 40px;
+            
+            h3{
+                @include fonts-value($color2, 16px, 600); 
+                margin-bottom: 27.3px
+            }
+
+            .ul{
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+                @include fonts-value($color5, 16px, 400); 
+            }
+        }
+    }
+
+    .bottom-footer{
+        flex-wrap: wrap;
+        p{
+            @include fonts-value($color5, 12px, 400); 
+        }
+
+        .ul{
+            gap: 12px;
+        }
+    }
+    
+}

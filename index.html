@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tera developer - Dr.Marwa</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+   <header class="header">
+        <div class="container">
+            <div class="row d-flex">
+                <div class="col-auto">
+                    <a>
+                        <img src="./imgs/Link.png" alt="Logo">
+                    </a>
+                </div>
+
+                <nav class="col-auto">
+                    <ul class="ul d-flex">
+                        <li>
+                            <a class="active" href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="services.html">Services</a>
+                        </li>
+
+                        <li>
+                            <a href="courses.html">Courses</a>
+                        </li>
+
+                        <li>
+                            <a href="workshops.html">Workshops</a>
+                        </li>
+
+                        <li>
+                            <a href="events.html">Events</a>
+                        </li>
+
+                        <li>
+                            <a href="contactUs.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="col-auto">
+                    <div class="d-flex header-links">
+                        <a>
+                            <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.2423 10.9448C12.9129 10.9448 14.2673 9.59044 14.2673 7.91978C14.2673 6.24911 12.9129 4.89478 11.2423 4.89478C9.57162 4.89478 8.21729 6.24911 8.21729 7.91978C8.21729 9.59044 9.57162 10.9448 11.2423 10.9448Z" stroke="white" stroke-width="1.65"/>
+                            <path d="M5.93138 16.8198L5.45068 17.6844C5.39613 17.7828 5.36821 17.8938 5.36968 18.0063C5.37115 18.1188 5.40196 18.229 5.45906 18.326C5.51616 18.423 5.59758 18.5034 5.69527 18.5593C5.79296 18.6152 5.90354 18.6446 6.01608 18.6447H16.4683C16.5808 18.6446 16.6914 18.6152 16.7891 18.5593C16.8868 18.5034 16.9682 18.423 17.0253 18.326C17.0824 18.229 17.1132 18.1188 17.1147 18.0063C17.1162 17.8938 17.0882 17.7828 17.0337 17.6844L16.553 16.8198C16.0268 15.8726 15.257 15.0835 14.3232 14.534C13.3894 13.9846 12.3256 13.6948 11.2422 13.6948C10.1587 13.6948 9.09499 13.9846 8.1612 14.534C7.22741 15.0835 6.45754 15.8726 5.93138 16.8198Z" stroke="white" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+
+                        <a>
+                            <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.94174 4.03564H12.508C13.1878 4.03564 13.8401 4.30734 14.3219 4.79024C14.8036 5.27498 15.0737 5.93071 15.0732 6.61404V8.33224H7.37654V6.61404C7.37654 5.92984 7.64714 5.27424 8.12784 4.79024C8.36584 4.55122 8.64867 4.36153 8.96013 4.23203C9.27159 4.10254 9.60554 4.03581 9.94284 4.03564M3.97314 8.33224H18.5107V17.1498C18.5107 17.7735 18.2643 18.373 17.8243 18.8141C17.3843 19.2563 16.7892 19.5038 16.1677 19.5038H6.31614C6.00824 19.5034 5.70345 19.4422 5.4192 19.3239C5.13495 19.2055 4.87681 19.0323 4.65954 18.8141C4.22028 18.3716 3.97359 17.7734 3.97314 17.1498V8.33224Z" stroke="white" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>                        
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <span>Software House & Learning Community</span>
+                <h1>Building Digital Solutions <br> & Growing Talents</h1>
+                <p>We craft E-Commerce and SaaS solutions that help businesses <br> grow, while empowering learners through our vibrant community <br> of courses, workshops, and events.</p>
+                
+                <div class="hero-btns d-flex">
+                    <div>
+                        <a class="hero-a1 d-flex">
+                            Start Your Project
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6.99999 14C5.95922 14.5876 5.11765 15.4726 4.58315 16.5416C4.04865 17.6106 3.84559 18.8148 3.99999 20C5.18515 20.1544 6.38942 19.9513 7.45841 19.4168C8.52741 18.8823 9.41242 18.0408 9.99999 17M4 13C5.78309 13.2119 7.44305 14.0175 8.71276 15.2872C9.98247 16.557 10.7881 18.2169 11 20C11.8839 19.4904 12.6233 18.7638 13.1482 17.8889C13.6732 17.014 13.9663 16.0197 14 15C15.6791 14.4093 17.1454 13.334 18.2133 11.91C19.2813 10.486 19.9031 8.77734 20 7C20 6.20435 19.6839 5.44129 19.1213 4.87868C18.5587 4.31607 17.7956 4 17 4C15.2227 4.09691 13.514 4.71867 12.09 5.78665C10.666 6.85464 9.59069 8.32089 9 10C7.98026 10.0337 6.98596 10.3268 6.11106 10.8518C5.23617 11.3767 4.50959 12.1161 4 13ZM14 9C14 9.26522 14.1054 9.51957 14.2929 9.70711C14.4804 9.89464 14.7348 10 15 10C15.2652 10 15.5196 9.89464 15.7071 9.70711C15.8946 9.51957 16 9.26522 16 9C16 8.73478 15.8946 8.48043 15.7071 8.29289C15.5196 8.10536 15.2652 8 15 8C14.7348 8 14.4804 8.10536 14.2929 8.29289C14.1054 8.48043 14 8.73478 14 9Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a class="hero-a2 d-flex">
+                            Join Community
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 21V20C8 19.4696 8.21071 18.9609 8.58579 18.5858C8.96086 18.2107 9.46957 18 10 18H14C14.5304 18 15.0391 18.2107 15.4142 18.5858C15.7893 18.9609 16 19.4696 16 20V21M17 10H19C19.5304 10 20.0391 10.2107 20.4142 10.5858C20.7893 10.9609 21 11.4696 21 12V13M3 13V12C3 11.4696 3.21071 10.9609 3.58579 10.5858C3.96086 10.2107 4.46957 10 5 10H7M10 13C10 13.5304 10.2107 14.0391 10.5858 14.4142C10.9609 14.7893 11.4696 15 12 15C12.5304 15 13.0391 14.7893 13.4142 14.4142C13.7893 14.0391 14 13.5304 14 13C14 12.4696 13.7893 11.9609 13.4142 11.5858C13.0391 11.2107 12.5304 11 12 11C11.4696 11 10.9609 11.2107 10.5858 11.5858C10.2107 11.9609 10 12.4696 10 13ZM15 5C15 5.53043 15.2107 6.03914 15.5858 6.41421C15.9609 6.78929 16.4696 7 17 7C17.5304 7 18.0391 6.78929 18.4142 6.41421C18.7893 6.03914 19 5.53043 19 5C19 4.46957 18.7893 3.96086 18.4142 3.58579C18.0391 3.21071 17.5304 3 17 3C16.4696 3 15.9609 3.21071 15.5858 3.58579C15.2107 3.96086 15 4.46957 15 5ZM5 5C5 5.53043 5.21071 6.03914 5.58579 6.41421C5.96086 6.78929 6.46957 7 7 7C7.53043 7 8.03914 6.78929 8.41421 6.41421C8.78929 6.03914 9 5.53043 9 5C9 4.46957 8.78929 3.96086 8.41421 3.58579C8.03914 3.21071 7.53043 3 7 3C6.46957 3 5.96086 3.21071 5.58579 3.58579C5.21071 3.96086 5 4.46957 5 5Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section class="sec2-Explore">
+        <div class="container d-flex">
+            <div class="sec2-text">
+                <span>EXPLORE</span>
+                <h2>Our Services</h2>
+                <p>Discover our specialized services designed to empower your <br> business in the world of technology.</p>
+                
+                <ul class="ul">
+                    <li class="d-flex">
+                        <div>
+                            <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.8408 25.9721L31.2383 17.5746L22.8408 9.17712" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M11.6441 9.17712L3.24658 17.5746L11.6441 25.9721" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>                       
+                        </div>
+                        <div>
+                            <h3>Front-end Development</h3>
+                            <p>Build fast, accessible websites with modern front-end tools like <br> React and Angular.</p>
+                        </div>
+                    </li>
+
+                    <li class="d-flex">
+                        <div>
+                            <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.2422 27.3718L27.0393 17.5747L31.238 21.7735L21.4409 31.5705L17.2422 27.3718Z" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M25.6399 18.9743L23.5405 8.4774L3.24658 3.57886L8.14512 23.8728L18.642 25.9722L25.6399 18.9743Z" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3.24658 3.57886L13.8638 14.1961" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M15.8429 18.9748C17.3891 18.9748 18.6424 17.7214 18.6424 16.1753C18.6424 14.6292 17.3891 13.3759 15.8429 13.3759C14.2968 13.3759 13.0435 14.6292 13.0435 16.1753C13.0435 17.7214 14.2968 18.9748 15.8429 18.9748Z" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg> 
+                        </div>                       
+                        <div>
+                            <h3>UI/UX Design</h3>
+                            <p>Craft user-friendly, beautiful interfaces that reflect your brand’s <br> identity.</p>
+                        </div>
+                    </li>
+
+                    <li class="d-flex">
+                        <div>
+                            <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M29.2648 19.5481L19.2298 29.5831C18.9699 29.8434 18.6611 30.0498 18.3213 30.1907C17.9815 30.3316 17.6173 30.4041 17.2494 30.4041C16.8816 30.4041 16.5173 30.3316 16.1775 30.1907C15.8377 30.0498 15.529 29.8434 15.269 29.5831L3.24658 17.5747V3.57886H17.2424L29.2648 15.6013C29.7862 16.1257 30.0788 16.8352 30.0788 17.5747C30.0788 18.3142 29.7862 19.0236 29.2648 19.5481Z" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10.2441 10.5768H10.2581" stroke="#CE9E4A" stroke-width="2.79917" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg> 
+                        </div>                       
+                        <div>
+                            <h3>Shopify Development</h3>
+                            <p>Develop custom Shopify stores and apps to grow your e-commerce <br> business.</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="sec2-link">
+                    <a class="sec2-a">
+                        Let's Build Together
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M15 7H1M15 7L9 13M15 7L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec3-Technology-Partners">
+        <div class="container">
+            <h3>Technology Partners</h3>
+            <ul class="ul d-flex">
+                <li>
+                    <a>
+                        <img src="./imgs/Sec3-1.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec3-2.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec3-3.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec3-4.png">
+                    </a>
+                </li>
+
+               <li>
+                    <a>
+                        <img src="./imgs/Sec3-5.png">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="sec4-Trusted-By">
+        <div class="container">
+            <h2>Trusted By</h2>
+            <p>Join the growing list of businesses and entrepreneurs who trust <br> us to bring their digital visions to life.</p>
+            
+            <ul class="ul d-flex">
+                <li>
+                    <a>
+                        <img src="./imgs/Sec4-1.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec4-2.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec4-3.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec4-4.png">
+                    </a>
+                </li>
+
+                <li>
+                    <a>
+                        <img src="./imgs/Sec4-5.png">
+                    </a>
+                </li>
+            </ul>
+
+            <p>From early-stage startups to established businesses, we help our <br> clients build scalable, high-quality solutions they can trust.</p>
+        </div>
+    </section>
+
+    <section class="sec5-Targets">
+        <div class="container">
+            <ul class="ul d-flex">
+                <li>
+                    <svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23.4321 11.764C16.8059 12.0744 10.3751 16.1341 3.38896 23.4417C2.95987 23.8905 2.95987 24.5984 3.38896 25.0472C10.3751 32.355 16.8059 36.4148 23.4321 36.7254C30.0316 37.0345 37.2158 33.6378 45.7478 25.0604C46.1963 24.6094 46.1963 23.8802 45.7478 23.4291C37.2158 14.8518 30.0316 11.4549 23.4321 11.764ZM23.3159 9.26672C30.9407 8.90957 38.7714 12.877 47.511 21.663C48.9306 23.09 48.9306 25.3995 47.511 26.8266C38.7714 35.6125 30.9407 39.5799 23.3159 39.2226C15.7177 38.8664 8.71456 34.2294 1.591 26.7778C0.237243 25.3618 0.237243 23.1271 1.59101 21.711C8.71456 14.2597 15.7177 9.62261 23.3159 9.26672Z" fill="white"/>
+                    <path d="M33.1694 24.2451C33.1694 28.9825 29.3138 32.7853 24.6045 32.7853C19.8952 32.7853 16.0396 28.9825 16.0396 24.2451C16.0396 19.5074 19.8952 15.7048 24.6045 15.7048C29.3138 15.7048 33.1694 19.5074 33.1694 24.2451ZM24.6045 30.2852C27.9587 30.2852 30.6779 27.5809 30.6779 24.2451C30.6779 20.9091 27.9587 18.2048 24.6045 18.2048C21.2502 18.2048 18.531 20.9091 18.531 24.2451C18.531 27.5809 21.2502 30.2852 24.6045 30.2852Z" fill="white"/>
+                    </svg>
+                    <h3>Intentional design</h3>
+                    <p>Everything we do starts with why</p>
+                </li>
+
+                <li>
+                    <svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M24.2422 12.819L20.6779 9.30204C16.5621 5.24081 9.88887 5.24081 5.77301 9.30204C1.65714 13.3633 1.65714 19.9479 5.77301 24.0091L24.2422 42.2331L42.7114 24.0091C46.8271 19.9479 46.8271 13.3633 42.7114 9.30204C38.5954 5.24081 31.9222 5.24081 27.8064 9.30204L24.2422 12.819ZM26.0782 7.59687C31.1487 2.59389 39.3692 2.59389 44.4394 7.59687C49.5099 12.5998 49.5099 20.7113 44.4394 25.7144L25.9702 43.9383C25.0159 44.8801 23.4685 44.8801 22.5141 43.9383L4.04489 25.7144C-1.02538 20.7113 -1.02538 12.5999 4.04489 7.59687C9.11518 2.5939 17.3358 2.59389 22.4061 7.59687L24.2422 9.4086L26.0782 7.59687Z" fill="white"/>
+                    </svg>
+                    <h3>Made with care</h3>
+                    <p>We believe in building better</p>
+                </li>
+
+                <li>
+                    <svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M30.9091 29.1385H18.9091C11.6189 29.1385 5.70908 35.1608 5.70908 42.5895V44.599H44.1091V42.5895C44.1091 35.1608 38.1993 29.1385 30.9091 29.1385ZM18.9091 26.6929C10.2934 26.6929 3.30908 33.8101 3.30908 42.5895V47.0446H46.5091V42.5895C46.5091 33.8101 39.5248 26.6929 30.9091 26.6929H18.9091Z" fill="white"/>
+                    <path d="M35.3721 12.45C35.3721 18.5281 30.5365 23.4554 24.572 23.4554C18.6073 23.4554 13.772 18.5281 13.772 12.45C13.772 6.37191 18.6073 1.44464 24.572 1.44464C30.5365 1.44464 35.3721 6.37191 35.3721 12.45ZM24.572 21.0097C29.2113 21.0097 32.9721 17.1774 32.9721 12.45C32.9721 7.72258 29.2113 3.89026 24.572 3.89026C19.9328 3.89026 16.172 7.72258 16.172 12.45C16.172 17.1774 19.9328 21.0097 24.572 21.0097Z" fill="white"/>
+                    </svg>
+                    <h3>A team with a goal</h3>
+
+                    <p>Real people making great products</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="sec6-learning-community">
+        <div class="container">
+            <span>Join Now</span>
+            <h2>Our Learning Community</h2>
+            <p>Grow your skills, connect with like-minded learners, and join a <br> community that supports your journey.</p>
+
+            <div class="row">
+                <div class="col-3">
+                    <div class="sec6-content">
+                        <div class="sec6-img">
+                            <img src="./imgs/Sec6-1.png">
+                        </div>
+                        <h3>Events</h3>
+                        <p>Join our tech events, webinars, and <br> hackathons to from experts, connect <br> with like-minded learners, and stay <br> updated with industry trends.</p>
+                        <div>
+                            <a class="sec6-link d-flex">
+                                Upcoming Events
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 16 14" fill="none">
+                                <path d="M15 7H1M15 7L9 13M15 7L9 1" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="sec6-content">
+                        <div class="sec6-img">
+                            <img src="./imgs/Sec6-2.png">
+                        </div>
+                        <h3>Interactive Courses</h3>
+                        <p>
+                            Our structured, step-by-step interactive courses help you learn <br> coding, design, and tech from scratch to advanced levels. Study at <br> your own pace with practical projects, clear explanations, and <br> mentorship to support your growth.
+                        </p>
+                        <div>
+                            <a class="sec6-link d-flex">
+                                View Courses
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 16 14" fill="none">
+                                <path d="M15 7H1M15 7L9 13M15 7L9 1" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-3">
+                    <div class="sec6-content">
+                        <div class="sec6-img">
+                            <img src="./imgs/Sec6-3.png">
+                        </div>
+                        <h3>Workshops</h3>
+                        <p>
+                            Our workshops are beginner-friendly, project-based, and guided by industry <br> professionals to help you apply what you <br> learn immediately.
+                        </p>
+                        <div>
+                            <a class="sec6-link d-flex">
+                                See Workshops
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 16 14" fill="none">
+                                <path d="M15 7H1M15 7L9 13M15 7L9 1" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec7-Top-reads">
+        <div class="container">
+            <h2>Explore Our Top Reads</h2>
+            <p>
+                Discover insights, practical tips, and in-depth articles to level up your tech <br> journey. Stay updated with our most loved reads on design, development, <br> and everything in between to help you grow and build better.
+            </p>
+
+            <div class="row">
+                <div class="col-3">
+                    <article>
+                        <div class="sec7-img">
+                            <img src="./imgs/Sec7-1.png">
+                        </div>
+                        <h3>Turning Visitors Into <br> Loyal Users</h3>
+                        <p>A fast website isn’t just a nice-to-have; <br> it’s essential for retaining visitors and <br> turning them ...</p>
+                        <div>
+                            <a class="sec7-link d-flex">
+                                Read more
+                                <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.2422 7.82446H1.24219M15.2422 7.82446L9.24219 13.8245M15.2422 7.82446L9.24219 1.82446" stroke="#CE9E4A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-3">
+                    <article>
+                        <div class="sec7-img">
+                            <img src="./imgs/Sec7-2.png">
+                        </div>
+                        <h3>Speed Is Your Silent <br> Salesperson</h3>
+                        <p>A fast website isn’t just a nice-to-have; <br> it’s essential for retaining visitors and <br> turning them ...</p>
+                        <div>
+                            <a class="sec7-link d-flex">
+                                Read more
+                                <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.2422 7.82446H1.24219M15.2422 7.82446L9.24219 13.8245M15.2422 7.82446L9.24219 1.82446" stroke="#CE9E4A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-3">
+                    <article>
+                        <div class="sec7-img">
+                            <img src="./imgs/Sec7-3.png">
+                        </div>
+                        <h3>Why Touch Typing?</h3>
+                        <p>Learn to type faster without looking at <br> your keyboard! Touch Typing helps <br> you type quickly, accur...</p>
+                        <div>
+                            <a class="sec7-link d-flex">
+                                Read more
+                                <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.2422 7.82446H1.24219M15.2422 7.82446L9.24219 13.8245M15.2422 7.82446L9.24219 1.82446" stroke="#CE9E4A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-3">
+                    <article>
+                        <div class="sec7-img">
+                            <img src="./imgs/Sec7-4.png">
+                        </div>
+                        <h3>Clickable Card Interface</h3>
+                        <p>Learn how to design a fully clickable <br> card without harming accessibility or <br> SEO. Discover why wra...</p>
+                        <div>
+                            <a class="sec7-link d-flex">
+                                Read more
+                                <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.2422 7.82446H1.24219M15.2422 7.82446L9.24219 13.8245M15.2422 7.82446L9.24219 1.82446" stroke="#CE9E4A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec8-Questions">
+        <div>
+            <h2>Have Questions? <br> We’ve Got You Covered.</h2>
+            <p>Find clear answers about our services, process, and community <br> benefits to help you take the next step with Teradevelopers.</p>
+
+            <ul class="ul d-flex">
+                <li>
+                    <p>What services does Teradevelopers offer?</p>
+                </li>
+
+                <li>
+                    <p>How can I start working with Teradevelopers?</p>
+                </li>
+
+                <li>
+                    <p>Do you offer maintenance and support after delivery?</p>
+                </li>
+
+                <li>
+                    <p>Why are some courses free at Teradevelopers?</p>
+                </li>
+
+                <li>
+                    <p>What will I gain from joining the Teradevelopers Community?</p>
+                </li>
+
+               <li>
+                    <p>Do I need to be an advanced developer to join the community?</p>
+                </li> 
+            </ul>
+
+            <div class="sec8-link">
+                <a class="sec8-link-a d-flex">
+                    Get Started With Us
+                    <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.2422 7.31445H1.24219M15.2422 7.31445L9.24219 13.3145M15.2422 7.31445L9.24219 1.31445" stroke="white" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="Top-footer row">
+                <div class="col-auto footer-logo">
+                    <div>
+                        <a>
+                        <img src="./imgs/Link.png" alt="Logo">
+                        </a>
+                    </div>
+                    <p>Our passion is mastery.<br> We craft learning experiences that empower<br> you to build and create for a lifetime.</p>
+                </div>
+
+                <div class="row col-auto footer-row">
+                    <div class="col-auto">
+                        <h3>Our Software House</h3>
+                        <ul class="ul d-flex">
+                            <li>
+                                <a>Services</a>
+                            </li>
+
+                            <li>
+                                <a>Projcets</a>
+                            </li>
+
+                            <li>
+                                <a>Book a Free Call</a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="col-auto">
+                        <h3>Our Community</h3>
+                        <ul class="ul d-flex">
+                            <li>
+                                <a>Courses</a>
+                            </li>
+
+                            <li>
+                                <a>Workshops</a>
+                            </li>
+
+                            <li>
+                                <a>Events</a>
+                            </li>
+
+                            <li>
+                                <a>Blog Posts</a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="col-auto">
+                        <h3>Our Courses</h3>
+                        <ul class="ul d-flex">
+                            <li>
+                                <a>Front-end Development Diploma</a>
+                            </li>
+
+                            <li>
+                                <a>UI/UX Design Course</a>
+                            </li>
+
+                            <li>
+                                <a>Javascript Professional Course</a>
+                            </li>
+
+                            <li>
+                                <a>UI Developer Course</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-footer row d-flex">
+                <p>© 2025 Teradevelopers, All Rights Reserved.</p>
+                <ul class="ul d-flex">
+                    <li>
+                        <a>
+                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M21.0515 2.65454H4.68951C3.90687 2.65454 3.24219 3.27351 3.24219 4.03603V20.4721C3.24219 21.2356 3.6783 21.8545 4.46093 21.8545H20.823C21.6065 21.8545 22.4422 21.2356 22.4422 20.4721V4.03603C22.4422 3.27351 21.8351 2.65454 21.0515 2.65454ZM10.5565 9.96883H13.1411V11.2863H13.1695C13.5635 10.5759 14.7274 9.85454 16.1665 9.85454C18.9286 9.85454 19.6993 11.3211 19.6993 14.0374V19.1117H16.9565V14.5375C16.9565 13.3215 16.471 12.2545 15.3354 12.2545C13.9567 12.2545 13.2994 13.188 13.2994 14.7204V19.1117H10.5565V9.96883ZM5.98504 19.1117H8.7279V9.96883H5.98504V19.1117ZM9.07076 6.76883C9.07076 7.71602 8.30367 8.48311 7.35647 8.48311C6.40928 8.48311 5.64219 7.71602 5.64219 6.76883C5.64219 5.82163 6.40928 5.05454 7.35647 5.05454C8.30367 5.05454 9.07076 5.82163 9.07076 6.76883Z" fill="#DADADA"/>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a>
+                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21.6424 12.3133C21.6424 6.97814 17.3452 2.65454 12.0424 2.65454C6.73958 2.65454 2.44238 6.97814 2.44238 12.3133C2.44238 17.1349 5.95238 21.1297 10.5424 21.8545V15.1057H8.10518V12.3121H10.5412V10.1845C10.5412 7.76414 11.9752 6.42614 14.1688 6.42614C15.2176 6.42614 16.3168 6.61574 16.3168 6.61574V8.99174H15.106C13.9132 8.99174 13.5424 9.73694 13.5424 10.5013V12.3133H16.2052L15.7792 15.1045H13.5424V21.8545C18.1324 21.1297 21.6424 17.1349 21.6424 12.3133Z" fill="#DADADA"/>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a>
+                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21.7503 11.8222C21.6607 9.37014 20.6275 7.04749 18.8661 5.33921C17.1047 3.63092 14.7515 2.66909 12.2979 2.65454H12.2516C10.5993 2.65332 8.97514 3.08231 7.5389 3.89929C6.10269 4.71628 4.90393 5.8931 4.06057 7.31399C3.21721 8.73487 2.75831 10.3509 2.72903 12.0029C2.69975 13.6549 3.10111 15.2862 3.8936 16.7361L3.0521 21.7715C3.05073 21.7818 3.05157 21.7924 3.05458 21.8023C3.05758 21.8123 3.06268 21.8215 3.06953 21.8293C3.07637 21.8373 3.08482 21.8435 3.09429 21.8479C3.10377 21.8523 3.11405 21.8544 3.12447 21.8545H3.13895L8.1194 20.7467C9.40624 21.3645 10.8154 21.6851 12.2429 21.6847C12.3337 21.6847 12.4244 21.6847 12.5151 21.6847C13.7707 21.6489 15.0069 21.3647 16.1521 20.8486C17.2973 20.3325 18.3291 19.5947 19.1877 18.6778C20.0463 17.7609 20.7148 16.683 21.1546 15.5063C21.5944 14.3296 21.7969 13.0775 21.7503 11.8222ZM12.4677 20.0297C12.3925 20.0297 12.3172 20.0297 12.2429 20.0297C10.9813 20.0313 9.73783 19.7293 8.61735 19.1496L8.36259 19.0164L4.98503 19.8144L5.60842 16.3973L5.46368 16.1523C4.77232 14.9735 4.39993 13.635 4.3832 12.2686C4.36646 10.9022 4.70595 9.55492 5.36822 8.35962C6.03051 7.1643 6.99273 6.16212 8.16013 5.45177C9.32752 4.74143 10.6598 4.34743 12.0258 4.30859C12.1017 4.30859 12.1779 4.30859 12.2545 4.30859C14.3169 4.3147 16.2943 5.13076 17.7608 6.58092C19.2272 8.0311 20.0653 9.99932 20.0943 12.0615C20.1235 14.1237 19.3413 16.1147 17.9164 17.6057C16.4914 19.0967 14.5378 19.9683 12.4765 20.0326L12.4677 20.0297Z" fill="#DADADA"/>
+                            <path d="M8.93461 7.57613C8.81704 7.57843 8.70112 7.60429 8.5937 7.65219C8.48629 7.70009 8.38957 7.76907 8.3093 7.85503C8.08252 8.0876 7.44851 8.6473 7.41184 9.8227C7.37516 10.9981 8.1964 12.1609 8.31122 12.3241C8.42608 12.487 9.88129 15.0261 12.2784 16.0557C13.6874 16.6628 14.305 16.7669 14.7054 16.7669C14.8704 16.7669 14.995 16.7495 15.1252 16.7419C15.5643 16.7149 16.5554 16.2073 16.7715 15.6553C16.9877 15.1033 17.0021 14.6207 16.9452 14.5243C16.8884 14.4278 16.732 14.3583 16.4966 14.2347C16.261 14.1112 15.1059 13.4936 14.8888 13.4067C14.8083 13.3693 14.7216 13.3467 14.6331 13.3402C14.5754 13.3432 14.5193 13.3603 14.4696 13.3899C14.4201 13.4194 14.3784 13.4607 14.3483 13.51C14.1554 13.7503 13.7124 14.2724 13.5638 14.423C13.5314 14.4603 13.4913 14.4904 13.4465 14.5114C13.4016 14.5324 13.3528 14.5437 13.3032 14.5445C13.2119 14.5405 13.1226 14.5165 13.0418 14.4741C12.342 14.177 11.7041 13.7513 11.1609 13.2195C10.6534 12.7193 10.2228 12.1467 9.88321 11.5202C9.75202 11.277 9.88321 11.1515 10.0029 11.0377C10.1226 10.9238 10.2509 10.7665 10.3744 10.6304C10.4758 10.5142 10.5603 10.3842 10.6254 10.2444C10.659 10.1795 10.676 10.1072 10.6748 10.0342C10.6737 9.961 10.6543 9.88939 10.6186 9.82558C10.5617 9.70399 10.1361 8.50834 9.93634 8.02873C9.77423 7.61859 9.5812 7.60509 9.41231 7.59254C9.27336 7.58289 9.11413 7.57807 8.95489 7.57324H8.93461" fill="#DADADA"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </footer>
+</body>
+</html>
